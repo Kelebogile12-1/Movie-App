@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Information</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <body>
+    <h1>Popular Movies</h1>
+
+    <button id="loadMoviesBtn">View Movies</button>
+
+    <p id="loading" style="display:none;">Loading movies...</p>
+
+    <div id="movie-container"></div>
+
+
+
+     <h1>Local Music Player</h1>
+
+    
+    <input type="file" id="audioFile" accept="audio/*">
+    <p id="fileName">No file selected</p>
+
+    <audio id="audioPlayer" controls></audio>
+
+   
+    <div class="buttons">
+        <button id="playBtn">Play</button>
+        <button id="pauseBtn">Pause</button>
+    </div>
+
+
+    <div id="dropArea">
+        Drag & Drop Audio File Here
+    </div>
+
+    <h2> Your Location</h2>
+    <p id="location">Fetching location...</p>
+
+    <h2> Sample Video</h2>
+    <video width="320" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+
+    <script src="script.js"></script>
+</body>
+
+</body>
+</html>
